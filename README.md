@@ -6,7 +6,7 @@ NovaCore/
 │   ├── Event.lua
 │   └── Cooldown.lua
 ├── examples/
-│   └── Example.server.lua
+│   └── Novacore.server.lua
 ├── README.md
 └── LICENSE
 
